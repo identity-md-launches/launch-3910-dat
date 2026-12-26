@@ -1,0 +1,14 @@
+{
+  "kind": "evm_contracts",
+  "contracts": [
+    {
+      "contract": "DatMerkleHomecoming",
+      "constructorArgs": [
+        "0x0a217e56b26a0739c3c51ad93d9f503c91cb5d79d7b82b5bb4eaeee22ca897a9",
+        "0x474c8eff577974f5adcda984b8dc1710f4c4fa3932112eb7ec66008a9e0712fb",
+        "0x293a101C65A367263141E0F354f1c6fCD190CEf3"
+      ]
+    }
+  ],
+  "notes": "DatMerkleHomecoming deploys DatRegistry in its constructor and is its sole minter. The registry mints seats 1 through 60 to the Zeroth holder. Its address is available from registry() on DatMerkleHomecoming. The immutable Sepolia test roots each cover four addresses, including the Zeroth holder."
+}
